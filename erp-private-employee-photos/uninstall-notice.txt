@@ -1,0 +1,39 @@
+ERP PRIVATE EMPLOYEE PHOTOS - UNINSTALL NOTES
+================================================
+
+SAFETY FIRST:
+-------------
+By default, this plugin ONLY removes database metadata during uninstall.
+Your employee photo files REMAIN in /wp-content/uploads/employee-photos/
+for safety reasons.
+
+WHY FILES ARE PRESERVED:
+------------------------
+1. Employee photos may be critical HR data
+2. You might reinstall the plugin later
+3. Manual backup/archival might be needed
+4. Other plugins might reference these files
+
+TO REMOVE FILES DURING UNINSTALL:
+---------------------------------
+If you're absolutely sure you want to delete ALL employee photos
+during uninstall, add this line to your wp-config.php file:
+
+define('WPERP_PRIVATE_PHOTOS_REMOVE_ALL', true);
+
+⚠️ WARNING: This action CANNOT be undone. All employee photos
+will be permanently deleted from your server.
+
+AFTER UNINSTALL:
+----------------
+1. Database metadata has been cleaned up
+2. Employee photo files are at: /wp-content/uploads/employee-photos/
+3. You can manually delete this folder via FTP or file manager
+4. Remember to remove any added Nginx rules from your vhost
+
+NEED HELP?
+----------
+If you encounter any issues during uninstall, please check:
+- WordPress debug log (/wp-content/debug.log)
+- Server error logs
+- Plugin support forum
