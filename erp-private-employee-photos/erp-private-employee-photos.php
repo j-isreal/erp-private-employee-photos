@@ -1,7 +1,8 @@
 <?php
 /**
  * Plugin Name: ERP Private Employee Photos
- * Description: Securely stores employee photos privately, accessible only to Admins and HR Managers
+ * Plugin URI: https://github.com/j-isreal/erp-private-employee-photos
+ * Description: Securely stores employee photos for ERP privately, accessible only to Admins and HR Managers
  * Version: 1.3.1
  * Author: Isreal Consulting, LLC
  * Author URI: https://www.icllc.cc/
